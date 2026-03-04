@@ -7,7 +7,7 @@
     "lint": "prettier index.js README.md LICENSE.md package.json --write"
   },
   "dependencies": {
-    "actions-toolkit": "^2.0.0",
+    "actions-toolkit": "^6.0.1",
     "base-64": "^0.1.0",
     "deep-equal": "^1.0.1"
   },
